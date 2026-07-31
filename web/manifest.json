@@ -1,0 +1,11 @@
+{
+  "name": "up2245302 - Supervisor Finder",
+  "short_name": "up2245302",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#3156A3",
+  "description": "Browse university supervisors and project ideas.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
